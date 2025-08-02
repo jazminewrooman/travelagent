@@ -1,0 +1,1 @@
+# Connects to Topcoder MCP server via SSE or HTTP

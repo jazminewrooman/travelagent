@@ -1,0 +1,16 @@
+{
+    "schema_version": "v1",
+    "name_for_human": "Travel Planner Agent",
+    "description_for_human": "Planifica tu viaje (vuelos + hoteles) dado un prompt libre.",
+    "auth": { "type": "none" },
+    "api": {
+      "type": "openapi",
+      "url": "/mcp/openapi.json"
+    },
+    "tools": [
+      { "name": "parse_trip",    "description": "Convierte el texto del usuario en datos estructurados." },
+      { "name": "search_flights","description": "Busca vuelos redondos con Booking." },
+      { "name": "search_hotels", "description": "Busca hoteles disponibles." }
+    ]
+  }
+  
